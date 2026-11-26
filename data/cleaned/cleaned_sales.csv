@@ -1,0 +1,9 @@
+customer_id,name,age,city,purchase_amount
+101,Raju,25.0,Bangalore,2500.0
+102,Priya,30.0,Delhi,3000.0
+103,Amit,29.0,Mumbai,1500.0
+104,Sneha,28.0,Pune,3000.0
+105,Rahul,35.0,Chennai,4500.0
+106,Kiran,29.0,Bangalore,999999.0
+107,Anita,24.0,Delhi,2200.0
+108,Vijay,32.0,Pune,3500.0

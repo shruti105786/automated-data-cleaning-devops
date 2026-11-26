@@ -1,0 +1,12 @@
+{
+    "total_records": 8,
+    "duplicates_removed": 1,
+    "missing_values_after_cleaning": {
+        "customer_id": 0,
+        "name": 0,
+        "age": 0,
+        "city": 0,
+        "purchase_amount": 0
+    },
+    "potential_outliers": 1
+}
